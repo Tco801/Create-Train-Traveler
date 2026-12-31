@@ -1,5 +1,6 @@
-
 package com.tt.traintravelermod;
+
+import com.tt.traintravelermod.item.CompanyTabletItem;
 
 import net.minecraft.world.item.Item;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -13,7 +14,9 @@ public class ModItems {
 
     public static final DeferredItem<Item> COMPANY_TABLET =
             ITEMS.register("company_tablet",
-                    () -> new Item(new Item.Properties().stacksTo(1)));
+                    () -> new CompanyTabletItem(
+                            new Item.Properties().stacksTo(1)
+                    ));
 
     public static void register(IEventBus modEventBus) {
         ITEMS.register(modEventBus);
