@@ -35,9 +35,14 @@ public class CreateTrainTraveler {
     private int tickCounter = 0;
 
     public CreateTrainTraveler(IEventBus modEventBus, ModContainer modContainer) {
-        NeoForge.EVENT_BUS.register(this);
-        modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
-        ModItems.register(modEventBus);
+       NeoForge.EVENT_BUS.register(this);
+       modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
+
+       // Registrazione degli item
+       ModItems.register(modEventBus);
+
+        // Registrazione della Creative Tab
+       ModCreativeTabs.CREATIVE_TABS.register(modEventBus);
     }
 
     @SubscribeEvent
