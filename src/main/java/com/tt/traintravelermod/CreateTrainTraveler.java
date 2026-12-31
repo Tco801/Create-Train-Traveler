@@ -37,6 +37,7 @@ public class CreateTrainTraveler {
     public CreateTrainTraveler(IEventBus modEventBus, ModContainer modContainer) {
         NeoForge.EVENT_BUS.register(this);
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
+        ModItems.register(modEventBus);
     }
 
     @SubscribeEvent

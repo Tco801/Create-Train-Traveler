@@ -176,7 +176,7 @@ async function loadTrainDetails() {
             trainNameEl.innerHTML = `
                 ${categoryHtml}
                 <div>
-                    <div style="font-size: 1.65rem; font-weight: 800; color: #111827;">${trainName}</div>
+                    <div style="font-size: 1.65rem; font-weight: 800; color: var(--text-main);">${trainName}</div>
                     ${catLabel ? `<div style="font-size: 0.85rem; font-weight: 700; color: #b91c1c; text-transform: uppercase;">${catLabel}</div>` : ""}
                 </div>
             `;
